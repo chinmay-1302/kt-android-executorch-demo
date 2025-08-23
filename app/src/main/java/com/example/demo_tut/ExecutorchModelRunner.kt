@@ -12,8 +12,8 @@ class ExecutorchModelRunner(private val context: Context) {
 
     private var module: Module? = null
 
-    // private val modelFileName = "mobilenet_v2.pte"
-    private val modelFileName = "alexnet.pte"
+    private val modelFileName = "mobilenet_v2.pte"
+    // private val modelFileName = "alexnet.pte"
 
     companion object {
         private const val TAG = "ExecutorchModelRunner"
